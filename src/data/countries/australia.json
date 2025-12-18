@@ -1,0 +1,378 @@
+{
+    "id": "australia",
+    "name": "Australia",
+    "flag": "🇦🇺",
+    "image": "https://images.unsplash.com/photo-1523482580672-01e6f283a05d?q=80&w=2000&auto=format&fit=crop",
+    "description": "Australia combines world-class education with an exceptional lifestyle, multicultural society, and clear pathways to permanent residency. With eight universities in the global top 100, Australia is a premier destination for international students seeking quality education and career opportunities.",
+    "whyStudyHere": {
+        "title": "Why Study in Australia?",
+        "reasons": [
+            {
+                "title": "World-Class Education",
+                "description": "Home to 7 of the world's top 100 universities with globally recognized degrees and cutting-edge research facilities."
+            },
+            {
+                "title": "Post-Study Work Rights",
+                "description": "Graduate work visa (485) allows 2-4 years of work rights after graduation, with clear PR pathways."
+            },
+            {
+                "title": "Multicultural Society",
+                "description": "Safe, welcoming environment with over 200 nationalities represented and strong international student support."
+            },
+            {
+                "title": "High Living Standards",
+                "description": "Excellent healthcare, public infrastructure, and quality of life consistently ranked among the world's best."
+            },
+            {
+                "title": "Work While Studying",
+                "description": "Unlimited work hours during semester breaks and up to 48 hours per fortnight during study periods."
+            },
+            {
+                "title": "Innovation & Research",
+                "description": "Leading research in medicine, engineering, environmental science, and technology with industry partnerships."
+            }
+        ]
+    },
+    "costOfLiving": {
+        "title": "Cost of Living in Australia",
+        "description": "Living costs in Australia vary by city. Sydney and Melbourne are more expensive, while cities like Brisbane, Adelaide, and Perth offer more affordable options.",
+        "currency": "AUD",
+        "monthlyExpenses": [
+            {
+                "category": "Accommodation",
+                "amount": "A$800 - A$1,500",
+                "description": "Shared apartment or student housing"
+            },
+            {
+                "category": "Food & Groceries",
+                "amount": "A$400 - A$600",
+                "description": "Cooking at home and occasional dining"
+            },
+            {
+                "category": "Transportation",
+                "amount": "A$100 - A$200",
+                "description": "Public transport with student concession"
+            },
+            {
+                "category": "Utilities",
+                "amount": "A$150 - A$250",
+                "description": "Electricity, gas, water"
+            },
+            {
+                "category": "Mobile & Internet",
+                "amount": "A$50 - A$100",
+                "description": "Phone and internet plan"
+            },
+            {
+                "category": "Miscellaneous",
+                "amount": "A$300 - A$500",
+                "description": "Entertainment, personal items, study materials"
+            }
+        ],
+        "totalMonthly": "A$1,800 - A$3,150",
+        "totalYearly": "A$21,600 - A$37,800"
+    },
+    "costOfStudying": {
+        "title": "Cost of Studying in Australia",
+        "description": "Australia offers high-quality education with tuition fees varying by institution, program, and level of study. Scholarships are available to help offset costs.",
+        "levels": [
+            {
+                "level": "English Language Courses",
+                "tuition": "A$300 - A$500/week",
+                "duration": "Variable (4-48 weeks)"
+            },
+            {
+                "level": "Vocational Education (VET/TAFE)",
+                "tuition": "A$4,000 - A$22,000/year",
+                "duration": "1-2 years"
+            },
+            {
+                "level": "Undergraduate (Bachelor's)",
+                "tuition": "A$20,000 - A$45,000/year",
+                "duration": "3-4 years"
+            },
+            {
+                "level": "Postgraduate (Master's)",
+                "tuition": "A$22,000 - A$50,000/year",
+                "duration": "1-2 years"
+            },
+            {
+                "level": "Doctoral (PhD)",
+                "tuition": "A$18,000 - A$42,000/year",
+                "duration": "3-4 years"
+            }
+        ],
+        "additionalCosts": [
+            {
+                "item": "Overseas Student Health Cover (OSHC)",
+                "cost": "A$500 - A$700/year"
+            },
+            {
+                "item": "Student Visa Application",
+                "cost": "A$710"
+            },
+            {
+                "item": "Textbooks & Materials",
+                "cost": "A$500 - A$1,000/year"
+            }
+        ],
+        "scholarships": [
+            "Australia Awards Scholarships",
+            "Destination Australia Scholarships",
+            "University-specific merit scholarships",
+            "Research Training Program (RTP) for PhD students"
+        ]
+    },
+    "popularUniversities": [
+        {
+            "name": "Australian National University (ANU)",
+            "location": "Canberra",
+            "ranking": "#1 in Australia, Top 30 globally",
+            "specializations": [
+                "Research",
+                "Politics",
+                "International Relations",
+                "Science"
+            ],
+            "tuition": "A$35,000 - A$48,000/year",
+            "website": "https://www.anu.edu.au"
+        },
+        {
+            "name": "University of Melbourne",
+            "location": "Melbourne",
+            "ranking": "Top 35 globally",
+            "specializations": [
+                "Medicine",
+                "Law",
+                "Education",
+                "Arts"
+            ],
+            "tuition": "A$32,000 - A$48,000/year",
+            "website": "https://www.unimelb.edu.au"
+        },
+        {
+            "name": "University of Sydney",
+            "location": "Sydney",
+            "ranking": "Top 40 globally",
+            "specializations": [
+                "Business",
+                "Engineering",
+                "Health Sciences",
+                "Architecture"
+            ],
+            "tuition": "A$35,000 - A$52,000/year",
+            "website": "https://www.sydney.edu.au"
+        },
+        {
+            "name": "University of Queensland (UQ)",
+            "location": "Brisbane",
+            "ranking": "Top 50 globally",
+            "specializations": [
+                "Biotechnology",
+                "Engineering",
+                "Tourism",
+                "Environmental Science"
+            ],
+            "tuition": "A$30,000 - A$45,000/year",
+            "website": "https://www.uq.edu.au"
+        },
+        {
+            "name": "Monash University",
+            "location": "Melbourne",
+            "ranking": "Top 60 globally",
+            "specializations": [
+                "Pharmacy",
+                "Nursing",
+                "Engineering",
+                "Business"
+            ],
+            "tuition": "A$32,000 - A$45,000/year",
+            "website": "https://www.monash.edu"
+        },
+        {
+            "name": "University of New South Wales (UNSW)",
+            "location": "Sydney",
+            "ranking": "Top 45 globally",
+            "specializations": [
+                "Engineering",
+                "Business",
+                "Law",
+                "Medicine"
+            ],
+            "tuition": "A$35,000 - A$50,000/year",
+            "website": "https://www.unsw.edu.au"
+        }
+    ],
+    "popularCourses": [
+        {
+            "course": "Business & Management",
+            "icon": "TrendingUp",
+            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+            "description": "Comprehensive MBA and business programs covering strategic management, marketing, finance, and international business with strong industry connections.",
+            "scope": "Excellent career opportunities in Australia's thriving business sector including consulting, banking, fintech, and corporate management. High demand for business graduates across major cities with competitive salaries and career growth potential.",
+            "averageSalary": "A$60,000 - A$120,000/year"
+        },
+        {
+            "course": "Engineering (All fields)",
+            "icon": "Settings",
+            "image": "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=800&q=80",
+            "description": "World-class engineering programs in civil, mechanical, electrical, mining, and chemical engineering with hands-on projects and industry placements.",
+            "scope": "Strong demand in mining, infrastructure, renewable energy, and construction sectors. Engineers Australia accreditation opens global opportunities. High salaries in mining and resources industry especially in Western Australia.",
+            "averageSalary": "A$70,000 - A$130,000/year"
+        },
+        {
+            "course": "Information Technology & Computer Science",
+            "icon": "Monitor",
+            "image": "https://images.unsplash.com/photo-1531297420492-604749b88f95?w=800&q=80",
+            "description": "Cutting-edge IT programs covering software engineering, cybersecurity, data science, cloud computing, and artificial intelligence applications.",
+            "scope": "Booming tech sector in Sydney, Melbourne, and Brisbane with high demand for software developers, data scientists, and cybersecurity experts. Strong startup ecosystem and opportunities with major tech companies and consulting firms.",
+            "averageSalary": "A$65,000 - A$140,000/year"
+        },
+        {
+            "course": "Nursing & Healthcare",
+            "icon": "Stethoscope",
+            "image": "https://images.unsplash.com/photo-1576091160550-217358c7e618?w=800&q=80",
+            "description": "Comprehensive nursing and healthcare programs with clinical placements in top hospitals, preparing students for registration with AHPRA.",
+            "scope": "Critical shortage of healthcare professionals ensures excellent job security. Nursing is on the priority skilled occupation list for PR. Opportunities in public/private hospitals, aged care, and specialized healthcare facilities nationwide.",
+            "averageSalary": "A$60,000 - A$110,000/year"
+        },
+        {
+            "course": "Accounting & Finance",
+            "icon": "Calculator",
+            "image": "https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80",
+            "description": "Professional accounting and finance programs aligned with CPA Australia and CA ANZ, covering financial reporting, taxation, audit, and corporate finance.",
+            "scope": "Accountants and financial analysts consistently in demand across all industries. Big 4 accounting firms, financial services, and corporate sectors actively recruit graduates. Pathway to PR through skilled migration programs.",
+            "averageSalary": "A$60,000 - A$115,000/year"
+        },
+        {
+            "course": "Data Science & Analytics",
+            "icon": "Database",
+            "image": "https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=800&q=80",
+            "description": "Advanced programs in data science, machine learning, big data analytics, and business intelligence using industry-standard tools and technologies.",
+            "scope": "Rapidly growing field with exceptional career prospects. High demand across finance, healthcare, retail, and tech sectors. Data scientists among the highest-paid professionals with opportunities for remote work and consulting.",
+            "averageSalary": "A$75,000 - A$150,000/year"
+        }
+    ],
+    "topCities": [
+        {
+            "name": "Melbourne",
+            "description": "Consistently ranked as one of the world's most liveable cities, Melbourne is Australia's cultural capital with vibrant arts, coffee culture, and diverse communities.",
+            "imageUrl": "https://images.unsplash.com/photo-1545044846-351ba102b6d5?w=800&q=80",
+            "studentPopulation": "280,000+",
+            "universities": 8,
+            "averageRent": "A$1,200 - A$1,800/month",
+            "highlights": [
+                "Cultural diversity",
+                "Arts & entertainment",
+                "Excellent public transport",
+                "Student-friendly"
+            ]
+        },
+        {
+            "name": "Sydney",
+            "description": "Australia's largest city offers iconic landmarks, beautiful beaches, and the highest concentration of top-ranked universities.",
+            "imageUrl": "https://images.unsplash.com/photo-1549180030-48bf079fb38a?w=800&q=80",
+            "studentPopulation": "250,000+",
+            "universities": 10,
+            "averageRent": "A$1,400 - A$2,000/month",
+            "highlights": [
+                "Iconic landmarks",
+                "Beach lifestyle",
+                "Job opportunities",
+                "International business hub"
+            ]
+        },
+        {
+            "name": "Brisbane",
+            "description": "Subtropical climate, outdoor lifestyle, and more affordable living costs make Brisbane increasingly popular among international students.",
+            "imageUrl": "https://images.unsplash.com/photo-1590214537938-425fe7b3085b?w=800&q=80",
+            "studentPopulation": "150,000+",
+            "universities": 5,
+            "averageRent": "A$900 - A$1,400/month",
+            "highlights": [
+                "Sunny weather",
+                "Affordable living",
+                "Relaxed lifestyle",
+                "Growing job market"
+            ]
+        },
+        {
+            "name": "Perth",
+            "description": "Western Australia's capital offers beautiful beaches, a laid-back lifestyle, and strong mining and energy sector opportunities.",
+            "imageUrl": "https://images.unsplash.com/photo-1595435742656-5272d0b3fa82?w=800&q=80",
+            "studentPopulation": "90,000+",
+            "universities": 5,
+            "averageRent": "A$800 - A$1,300/month",
+            "highlights": [
+                "Beautiful beaches",
+                "Lower cost of living",
+                "Mining industry jobs",
+                "Regional benefits"
+            ]
+        },
+        {
+            "name": "Adelaide",
+            "description": "Known as the 'City of Churches,' Adelaide offers the most affordable living costs among major cities with regional study benefits.",
+            "imageUrl": "https://images.unsplash.com/photo-1590214537932-c46905f42fae?w=800&q=80",
+            "studentPopulation": "70,000+",
+            "universities": 3,
+            "averageRent": "A$700 - A$1,100/month",
+            "highlights": [
+                "Most affordable",
+                "Regional PR pathways",
+                "Wine country",
+                "Friendly community"
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "question": "How many hours can I work while studying in Australia?",
+            "answer": "From July 2023, international students can work up to 48 hours per fortnight during semester and unlimited hours during scheduled breaks. This provides excellent opportunities to gain work experience and support your living expenses."
+        },
+        {
+            "question": "What is the Temporary Graduate visa (485)?",
+            "answer": "The subclass 485 visa allows international graduates to live, study, and work in Australia temporarily after completing their studies. Duration varies: 2 years for Bachelor's/Master's by coursework, 3 years for Master's by research, and up to 4 years for Doctoral degrees."
+        },
+        {
+            "question": "Can I get Permanent Residency (PR) after studying in Australia?",
+            "answer": "Yes! Australia has clear PR pathways for international graduates. You can apply through skilled migration programs (189/190/491 visas) if you study in-demand courses, meet points requirements, gain work experience, and demonstrate English proficiency. Regional study provides additional points."
+        },
+        {
+            "question": "What is OSHC and is it mandatory?",
+            "answer": "Overseas Student Health Cover (OSHC) is mandatory health insurance for international students. It costs approximately A$500-700 per year and covers medical and hospital expenses. You must maintain OSHC for the entire duration of your student visa."
+        },
+        {
+            "question": "What English language tests are accepted?",
+            "answer": "Australian universities accept IELTS, PTE Academic, TOEFL iBT, and Cambridge English. Most undergraduate programs require IELTS 6.0-6.5 overall, while postgraduate programs typically require 6.5-7.0. Some programs may have higher requirements."
+        },
+        {
+            "question": "How much bank balance do I need to show for a student visa?",
+            "answer": "You need to demonstrate you can cover tuition fees plus living costs (approximately A$24,505 per year for yourself, plus additional amounts for family members if applicable). You should show at least A$30,000-50,000 for the first year depending on your course and living arrangements."
+        },
+        {
+            "question": "Are there scholarships available for international students?",
+            "answer": "Yes! Australia offers various scholarships including Australia Awards (full scholarships for selected countries), Destination Australia (up to A$15,000/year for regional study), and numerous university-specific merit and equity scholarships. Research scholarships are also available for PhD students."
+        },
+        {
+            "question": "What are the intakes for Australian universities?",
+            "answer": "Australian universities typically have two main intakes: February/March (Semester 1) and July/August (Semester 2). Some universities also offer a November intake for selected programs. Application deadlines are usually 3-4 months before the intake date."
+        },
+        {
+            "question": "Is Australia safe for international students?",
+            "answer": "Yes, Australia is very safe with low crime rates and strong legal protections for international students under the ESOS Act. Universities provide 24/7 security, and cities have excellent public safety infrastructure. Australia also has comprehensive welfare and support services for students."
+        }
+    ],
+    "quickFacts": {
+        "visaSuccess": "95%",
+        "workRights": "48 hours/fortnight during semester",
+        "postStudyVisa": "2-4 years depending on qualification",
+        "intakes": [
+            "February",
+            "July",
+            "November"
+        ],
+        "universities": 43,
+        "languageRequirement": "IELTS 6.0-7.0 / PTE 50-65"
+    }
+}

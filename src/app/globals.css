@@ -1,26 +1,130 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* 1. Define the dark variant */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* 2. Setup Base Variables & Typography */
+@theme {
+  --font-sans: var(--font-jakarta), ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+  --font-display: var(--font-outfit), ui-sans-serif, system-ui, sans-serif;
+
+  --animate-fade-in: fade-in 0.5s ease-out;
+  --animate-slide-up: slide-up 0.5s ease-out;
+  --animate-float: float 6s ease-in-out infinite;
+
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+    }
+
+    100% {
+      opacity: 1;
+    }
+  }
+
+  @keyframes slide-up {
+    0% {
+      transform: translateY(20px);
+      opacity: 0;
+    }
+
+    100% {
+      transform: translateY(0);
+      opacity: 1;
+    }
+  }
+
+  @keyframes float {
+
+    0%,
+    100% {
+      transform: translateY(0);
+    }
+
+    50% {
+      transform: translateY(-10px);
+    }
+  }
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
+@layer base {
   :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
+    --background: 255 255 255;
+    /* White */
+    --foreground: 15 23 42;
+    /* Slate 900 - Darker for better contrast */
+
+    --primary: 234 88 12;
+    /* Orange 600 - Dynamic Primary */
+    --primary-foreground: 255 255 255;
+
+    --secondary: 241 245 249;
+    /* Slate 100 */
+    --secondary-foreground: 15 23 42;
+    /* Slate 900 */
+
+    --muted: 248 250 252;
+    /* Slate 50 */
+    --muted-foreground: 100 116 139;
+    /* Slate 500 */
+
+    --border: 226 232 240;
+    /* Slate 200 */
+  }
+
+  .dark {
+    --background: 2 6 23;
+    /* Slate 950 */
+    --foreground: 248 250 252;
+    /* Slate 50 */
+
+    --primary: 249 115 22;
+    /* Orange 500 - Slightly brighter for dark mode */
+    --primary-foreground: 255 255 255;
+
+    --secondary: 30 41 59;
+    /* Slate 800 */
+    --secondary-foreground: 248 250 252;
+
+    --muted: 15 23 42;
+    /* Slate 900 */
+    --muted-foreground: 148 163 184;
+    /* Slate 400 */
+
+    --border: 30 41 59;
+    /* Slate 800 */
   }
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  @apply bg-[rgb(var(--background))] text-[rgb(var(--foreground))] antialiased transition-colors duration-300;
+  font-family: var(--font-sans);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+  letter-spacing: -0.025em;
+}
+
+@layer utilities {
+  .glass-panel {
+    @apply bg-white/70 dark:bg-slate-900/70 backdrop-blur-xl border border-white/20 dark:border-slate-800/50 shadow-xl;
+  }
+
+  .glass-card {
+    @apply bg-white/50 dark:bg-slate-900/50 backdrop-blur-md border border-white/20 dark:border-slate-700/30 hover:bg-white/80 dark:hover:bg-slate-800/80 transition-all duration-300;
+  }
+
+  .text-gradient {
+    @apply bg-clip-text text-transparent bg-gradient-to-r from-orange-600 to-orange-500 dark:from-orange-500 dark:to-orange-400;
+  }
+
+  .text-gradient-slate {
+    @apply bg-clip-text text-transparent bg-gradient-to-br from-slate-900 via-slate-700 to-slate-900 dark:from-white dark:via-slate-200 dark:to-slate-400;
+  }
 }

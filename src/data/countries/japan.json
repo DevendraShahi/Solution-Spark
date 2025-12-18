@@ -1,0 +1,354 @@
+{
+    "id": "japan",
+    "name": "Japan",
+    "flag": "🇯🇵",
+    "image": "https://images.unsplash.com/photo-1528164344705-47542687000d?q=80&w=2092&auto=format&fit=crop",
+    "description": "Japan offers a unique blend of high-quality education, cutting-edge technology, and rich cultural heritage. As one of the world's most advanced economies, it provides international students with exceptional academic programs, research opportunities, and a pathway to global careers.",
+    "whyStudyHere": {
+        "title": "Why Study in Japan?",
+        "reasons": [
+            {
+                "title": "Academic Excellence",
+                "description": "Home to prestigious institutions ranked among the world's top universities, Japan excels in engineering, robotics, IT, and research."
+            },
+            {
+                "title": "Technological Innovation",
+                "description": "Study in the birthplace of cutting-edge technology with access to leading companies like Sony, Toyota, and Nintendo."
+            },
+            {
+                "title": "Cultural Richness",
+                "description": "Experience a perfect blend of ancient traditions and modern lifestyle in one of the world's safest countries."
+            },
+            {
+                "title": "Career Opportunities",
+                "description": "Post-graduation work visa options and strong employment prospects in global Japanese companies."
+            },
+            {
+                "title": "Affordable Education",
+                "description": "Lower tuition fees compared to Western countries, with numerous scholarship opportunities for international students."
+            },
+            {
+                "title": "Quality of Life",
+                "description": "Excellent public transportation, healthcare, safety, and a welcoming environment for international students."
+            }
+        ]
+    },
+    "costOfLiving": {
+        "title": "Cost of Living in Japan",
+        "description": "Japan's cost of living varies by city, with Tokyo being the most expensive. However, student-friendly cities offer affordable living options.",
+        "currency": "JPY",
+        "monthlyExpenses": [
+            {
+                "category": "Accommodation",
+                "amount": "¥50,000 - ¥80,000",
+                "description": "Shared apartment or dormitory"
+            },
+            {
+                "category": "Food & Groceries",
+                "amount": "¥30,000 - ¥50,000",
+                "description": "Cooking at home and occasional dining out"
+            },
+            {
+                "category": "Transportation",
+                "amount": "¥10,000 - ¥15,000",
+                "description": "Student discount on public transport"
+            },
+            {
+                "category": "Utilities",
+                "amount": "¥8,000 - ¥12,000",
+                "description": "Electricity, water, internet"
+            },
+            {
+                "category": "Mobile & Internet",
+                "amount": "¥5,000 - ¥8,000",
+                "description": "Basic mobile plan with data"
+            },
+            {
+                "category": "Miscellaneous",
+                "amount": "¥15,000 - ¥25,000",
+                "description": "Entertainment, shopping, personal expenses"
+            }
+        ],
+        "totalMonthly": "¥118,000 - ¥190,000",
+        "totalYearly": "¥1,416,000 - ¥2,280,000"
+    },
+    "costOfStudying": {
+        "title": "Cost of Studying in Japan",
+        "description": "Japan offers affordable education with various scholarship programs. Tuition fees vary based on institution type and program level.",
+        "levels": [
+            {
+                "level": "Language School",
+                "tuition": "¥600,000 - ¥800,000/year",
+                "duration": "6 months - 2 years"
+            },
+            {
+                "level": "Undergraduate (Bachelor's)",
+                "tuition": "¥535,000 - ¥1,000,000/year",
+                "duration": "4 years"
+            },
+            {
+                "level": "Graduate (Master's)",
+                "tuition": "¥535,000 - ¥900,000/year",
+                "duration": "2 years"
+            },
+            {
+                "level": "Doctoral (PhD)",
+                "tuition": "¥535,000 - ¥800,000/year",
+                "duration": "3-5 years"
+            }
+        ],
+        "additionalCosts": [
+            {
+                "item": "Admission Fee (One-time)",
+                "cost": "¥200,000 - ¥300,000"
+            },
+            {
+                "item": "Examination Fee",
+                "cost": "¥15,000 - ¥30,000"
+            },
+            {
+                "item": "Health Insurance",
+                "cost": "¥20,000 - ¥25,000/year"
+            }
+        ],
+        "scholarships": [
+            "MEXT Scholarship (Full tuition + stipend)",
+            "JASSO Scholarship",
+            "University-specific scholarships",
+            "Private foundation scholarships"
+        ]
+    },
+    "popularUniversities": [
+        {
+            "name": "University of Tokyo",
+            "location": "Tokyo",
+            "ranking": "#1 in Japan, Top 25 globally",
+            "specializations": [
+                "Engineering",
+                "Science",
+                "Medicine",
+                "Liberal Arts"
+            ],
+            "tuition": "¥535,800/year",
+            "website": "https://www.u-tokyo.ac.jp"
+        },
+        {
+            "name": "Kyoto University",
+            "location": "Kyoto",
+            "ranking": "#2 in Japan, Top 35 globally",
+            "specializations": [
+                "Research",
+                "Engineering",
+                "Science",
+                "Medicine"
+            ],
+            "tuition": "¥535,800/year",
+            "website": "https://www.kyoto-u.ac.jp"
+        },
+        {
+            "name": "Tokyo Institute of Technology",
+            "location": "Tokyo",
+            "ranking": "#3 in Japan for Engineering",
+            "specializations": [
+                "Engineering",
+                "Technology",
+                "Science"
+            ],
+            "tuition": "¥535,800/year",
+            "website": "https://www.titech.ac.jp"
+        },
+        {
+            "name": "Osaka University",
+            "location": "Osaka",
+            "ranking": "Top 5 in Japan",
+            "specializations": [
+                "Medicine",
+                "Engineering",
+                "Science",
+                "Humanities"
+            ],
+            "tuition": "¥535,800/year",
+            "website": "https://www.osaka-u.ac.jp"
+        },
+        {
+            "name": "Waseda University",
+            "location": "Tokyo",
+            "ranking": "Top private university in Japan",
+            "specializations": [
+                "Business",
+                "Political Science",
+                "International Relations"
+            ],
+            "tuition": "¥900,000 - ¥1,200,000/year",
+            "website": "https://www.waseda.jp"
+        },
+        {
+            "name": "Keio University",
+            "location": "Tokyo",
+            "ranking": "Leading private university",
+            "specializations": [
+                "Business",
+                "Law",
+                "Medicine",
+                "Science"
+            ],
+            "tuition": "¥900,000 - ¥1,300,000/year",
+            "website": "https://www.keio.ac.jp"
+        }
+    ],
+    "popularCourses": [
+        {
+            "course": "Computer Science & IT",
+            "icon": "Code",
+            "image": "https://images.unsplash.com/photo-1571171637578-41bc2dd41cd2?w=800&q=80",
+            "description": "Comprehensive program covering software development, algorithms, data structures, and emerging technologies like AI and machine learning.",
+            "scope": "High demand in Japan's tech sector with opportunities in software companies, startups, and major tech giants like Sony, Nintendo, and Rakuten. Strong job market for cloud computing, cybersecurity, and web development specialists.",
+            "averageSalary": "¥4,500,000 - ¥8,000,000/year"
+        },
+        {
+            "course": "Robotics & Automation",
+            "icon": "Cpu",
+            "image": "https://images.unsplash.com/photo-1485827404703-89b55fcc595e?w=800&q=80",
+            "description": "Advanced study of robotics engineering, automation systems, AI integration, and industrial applications in manufacturing and service industries.",
+            "scope": "Japan is a global leader in robotics with excellent career prospects in automotive, manufacturing, healthcare robotics, and AI-driven automation. Companies like Toyota, Honda, and Fanuc actively recruit robotics engineers.",
+            "averageSalary": "¥5,000,000 - ¥9,000,000/year"
+        },
+        {
+            "course": "Business & Management",
+            "icon": "Briefcase",
+            "image": "https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?w=800&q=80",
+            "description": "MBA and business programs focusing on international business, Japanese business practices, strategic management, and entrepreneurship.",
+            "scope": "Strong opportunities in multinational corporations, Japanese trading companies (sogo shosha), consulting firms, and startups. Valuable for careers in finance, marketing, supply chain management, and business development.",
+            "averageSalary": "¥4,000,000 - ¥7,000,000/year"
+        },
+        {
+            "course": "Engineering (Mechanical/Electrical)",
+            "icon": "Cog",
+            "image": "https://images.unsplash.com/photo-1581093458791-9f302e688336?w=800&q=80",
+            "description": "Rigorous engineering programs covering mechanical design, electrical systems, automotive engineering, and advanced manufacturing technologies.",
+            "scope": "Exceptional career opportunities in Japan's renowned automotive and electronics industries. High demand for engineers in companies like Toyota, Nissan, Panasonic, and various manufacturing firms.",
+            "averageSalary": "¥4,500,000 - ¥8,500,000/year"
+        },
+        {
+            "course": "Japanese Language & Culture",
+            "icon": "Languages",
+            "image": "https://images.unsplash.com/photo-1544716278-ca5e3f4abd8c?w=800&q=80",
+            "description": "Intensive Japanese language training combined with cultural studies, literature, and Japanese society to achieve professional fluency.",
+            "scope": "Essential for careers in translation, interpretation, teaching, tourism, and cultural exchange. Opens doors to various roles in Japanese companies requiring bilingual professionals.",
+            "averageSalary": "¥3,500,000 - ¥6,000,000/year"
+        },
+        {
+            "course": "Medicine & Healthcare",
+            "icon": "Heart",
+            "image": "https://images.unsplash.com/photo-1532187863486-abf9dbad1b69?w=800&q=80",
+            "description": "Comprehensive medical education and healthcare programs including clinical practice, research, and specialized medical fields.",
+            "scope": "High-paying career in Japan's advanced healthcare system. Growing demand for medical professionals due to aging population. Opportunities in hospitals, research institutions, and pharmaceutical companies.",
+            "averageSalary": "¥6,000,000 - ¥12,000,000/year"
+        }
+    ],
+    "topCities": [
+        {
+            "name": "Tokyo",
+            "description": "Japan's bustling capital offers the most universities, internship opportunities, and a vibrant international community.",
+            "imageUrl": "https://images.unsplash.com/photo-1540959733332-eab4deabeeaf?w=800&q=80",
+            "studentPopulation": "300,000+",
+            "universities": 140,
+            "averageRent": "¥70,000 - ¥100,000/month",
+            "highlights": [
+                "World-class universities",
+                "Tech hub",
+                "Excellent transport",
+                "Diverse culture"
+            ]
+        },
+        {
+            "name": "Kyoto",
+            "description": "The cultural heart of Japan, known for its historic temples, traditional atmosphere, and prestigious universities.",
+            "imageUrl": "https://images.unsplash.com/photo-1493976040374-85c8e12f0c0e?w=800&q=80",
+            "studentPopulation": "150,000+",
+            "universities": 38,
+            "averageRent": "¥50,000 - ¥70,000/month",
+            "highlights": [
+                "Historic beauty",
+                "Top research universities",
+                "Peaceful environment",
+                "Cultural experiences"
+            ]
+        },
+        {
+            "name": "Osaka",
+            "description": "Dynamic city with a friendly atmosphere, excellent food culture, and lower living costs than Tokyo.",
+            "imageUrl": "https://images.unsplash.com/photo-1589452271712-64b8a66c7b71?w=800&q=80",
+            "studentPopulation": "100,000+",
+            "universities": 55,
+            "averageRent": "¥50,000 - ¥75,000/month",
+            "highlights": [
+                "Affordable living",
+                "Great food scene",
+                "Business opportunities",
+                "Friendly locals"
+            ]
+        },
+        {
+            "name": "Fukuoka",
+            "description": "Gateway to Asia with a relaxed lifestyle, growing tech scene, and very affordable living costs.",
+            "imageUrl": "https://images.unsplash.com/photo-1590559899731-a382839e5549?w=800&q=80",
+            "studentPopulation": "80,000+",
+            "universities": 25,
+            "averageRent": "¥40,000 - ¥60,000/month",
+            "highlights": [
+                "Lowest cost of living",
+                "Beach city",
+                "Startup hub",
+                "International gateway"
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "question": "Do I need to speak Japanese to study in Japan?",
+            "answer": "Not necessarily. Many universities offer English-taught programs, especially at the graduate level. However, learning basic Japanese is highly recommended for daily life and better integration. Language schools offer Japanese courses before you start your degree program."
+        },
+        {
+            "question": "Can I work part-time while studying in Japan?",
+            "answer": "Yes! International students with a student visa can work up to 28 hours per week during semesters and up to 40 hours per week during holidays. You'll need to obtain a 'Permission to Engage in Activity Other Than That Permitted' from immigration."
+        },
+        {
+            "question": "What scholarships are available for international students?",
+            "answer": "Japan offers numerous scholarships including the prestigious MEXT Scholarship (full tuition + monthly stipend of ¥117,000-145,000), JASSO scholarships, university-specific scholarships, and various private foundation scholarships. Many scholarships don't require repayment."
+        },
+        {
+            "question": "What are the visa requirements for studying in Japan?",
+            "answer": "You'll need a Certificate of Eligibility (COE) issued by your university, which takes 1-3 months to process. After receiving the COE, apply for a student visa at your nearest Japanese embassy. You'll need proof of financial support (around ¥2,000,000 for first year), admission letter, and passport."
+        },
+        {
+            "question": "Can I stay in Japan after graduation?",
+            "answer": "Yes! Graduates can apply for a job-hunting visa valid for up to 18 months to find employment. Once you secure a job, you can switch to a work visa. After working for several years, you may become eligible for permanent residency."
+        },
+        {
+            "question": "How safe is Japan for international students?",
+            "answer": "Japan is one of the safest countries in the world with very low crime rates. Cities are safe to walk at night, and the lost-and-found system is remarkably efficient. The society is orderly and respectful, making it an ideal place for international students."
+        },
+        {
+            "question": "What is the academic calendar in Japan?",
+            "answer": "The Japanese academic year typically starts in April and ends in March, divided into two semesters (April-September and October-March). Some universities also offer September/October intake for international students. There are breaks in summer (August) and winter (late December-early January)."
+        },
+        {
+            "question": "How much money should I bring initially?",
+            "answer": "It's recommended to bring around ¥500,000-800,000 (approximately $3,500-5,500 USD) for initial expenses including accommodation deposits, setting up utilities, first month's rent, initial groceries, and emergency funds before you receive your first scholarship payment or part-time job salary."
+        }
+    ],
+    "quickFacts": {
+        "visaSuccess": "98%",
+        "workRights": "28 hours/week during study",
+        "postStudyVisa": "18 months job-hunting visa",
+        "intakes": [
+            "April",
+            "July",
+            "October",
+            "January"
+        ],
+        "universities": 780,
+        "languageRequirement": "JLPT N2 or English proficiency (IELTS 6.0+)"
+    }
+}

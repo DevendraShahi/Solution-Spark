@@ -1,0 +1,402 @@
+{
+    "id": "europe",
+    "name": "Europe",
+    "flag": "🇪🇺",
+    "image": "https://images.unsplash.com/photo-1467269204594-9661b134dd2b?q=80&w=2070&auto=format&fit=crop",
+    "description": "Europe offers diverse educational opportunities across 27+ countries with many offering low or no tuition fees. Experience world-class education, rich cultural heritage, and the ability to travel across Schengen countries while studying in top-ranked institutions.",
+    "whyStudyHere": {
+        "title": "Why Study in Europe?",
+        "reasons": [
+            {
+                "title": "Affordable/Free Education",
+                "description": "Countries like Germany, Norway, and Finland offer free or very low tuition fees for international students at public universities."
+            },
+            {
+                "title": "Schengen Visa Benefits",
+                "description": "Travel freely across 27 European countries while studying, experiencing diverse cultures and languages."
+            },
+            {
+                "title": "World-Class Universities",
+                "description": "Home to some of the oldest and most prestigious universities globally with strong research traditions."
+            },
+            {
+                "title": "English-Taught Programs",
+                "description": "Thousands of programs taught entirely in English, especially at Master's level, across various disciplines."
+            },
+            {
+                "title": "Cultural Diversity",
+                "description": "Experience rich history, art, architecture, and cultures spanning thousands of years across multiple countries."
+            },
+            {
+                "title": "Career Opportunities",
+                "description": "European economy offers strong job markets in tech, engineering, research, and business sectors with work permits after graduation."
+            }
+        ]
+    },
+    "costOfLiving": {
+        "title": "Cost of Living in Europe",
+        "description": "Living costs vary dramatically across European countries. Eastern Europe (Poland, Czech Republic) is most affordable, while cities like Zurich, London, and Copenhagen are expensive.",
+        "currency": "EUR",
+        "monthlyExpenses": [
+            {
+                "category": "Accommodation",
+                "amount": "€300 - €800",
+                "description": "Shared apartment or student housing (varies by country)"
+            },
+            {
+                "category": "Food & Groceries",
+                "amount": "€200 - €400",
+                "description": "Cooking at home and occasional dining"
+            },
+            {
+                "category": "Transportation",
+                "amount": "€50 - €100",
+                "description": "Public transport with student discount"
+            },
+            {
+                "category": "Utilities",
+                "amount": "€80 - €150",
+                "description": "Often included in accommodation"
+            },
+            {
+                "category": "Mobile & Internet",
+                "amount": "€20 - €50",
+                "description": "Very affordable in most EU countries"
+            },
+            {
+                "category": "Miscellaneous",
+                "amount": "€150 - €300",
+                "description": "Entertainment, personal items, travel"
+            }
+        ],
+        "totalMonthly": "€800 - €1,800",
+        "totalYearly": "€9,600 - €21,600"
+    },
+    "costOfStudying": {
+        "title": "Cost of Studying in Europe",
+        "description": "Tuition fees vary dramatically by country. Public universities in Germany, Norway, and Finland are free for all students, while others charge moderate fees. Private universities cost more.",
+        "levels": [
+            {
+                "level": "Language Courses",
+                "tuition": "€200 - €800/month",
+                "duration": "3-12 months"
+            },
+            {
+                "level": "Undergraduate (Bachelor's)",
+                "tuition": "Free - €15,000/year",
+                "duration": "3-4 years",
+                "note": "Free in Germany, Norway, Finland (public unis)"
+            },
+            {
+                "level": "Postgraduate (Master's)",
+                "tuition": "Free - €20,000/year",
+                "duration": "1-2 years",
+                "note": "Free in Germany, Norway (public unis)"
+            },
+            {
+                "level": "Doctoral (PhD)",
+                "tuition": "Free - €5,000/year",
+                "duration": "3-4 years",
+                "note": "Often comes with paid research positions"
+            }
+        ],
+        "countrySpecificFees": [
+            {
+                "country": "Germany",
+                "tuition": "Free (public unis)",
+                "semesterFee": "€150-350/semester for admin costs"
+            },
+            {
+                "country": "Norway",
+                "tuition": "Free (public unis)",
+                "semesterFee": "€30-70/semester"
+            },
+            {
+                "country": "France",
+                "tuition": "€170-650/year (public unis)",
+                "note": "Very affordable public education"
+            },
+            {
+                "country": "Netherlands",
+                "tuition": "€6,000-15,000/year",
+                "note": "Moderate fees, high quality"
+            },
+            {
+                "country": "Sweden",
+                "tuition": "€8,000-15,000/year",
+                "note": "Free for EU students"
+            }
+        ],
+        "scholarships": [
+            "Erasmus+ scholarships",
+            "DAAD Scholarships (Germany)",
+            "Eiffel Excellence Scholarship (France)",
+            "Dutch Orange Knowledge Programme",
+            "Country-specific government scholarships"
+        ]
+    },
+    "popularUniversities": [
+        {
+            "name": "Technical University of Munich (TUM)",
+            "location": "Munich, Germany",
+            "ranking": "#1 in Germany, Top 50 globally",
+            "specializations": [
+                "Engineering",
+                "Technology",
+                "Natural Sciences",
+                "Medicine"
+            ],
+            "tuition": "Free + €145/semester",
+            "website": "https://www.tum.de"
+        },
+        {
+            "name": "ETH Zurich",
+            "location": "Zurich, Switzerland",
+            "ranking": "#6 globally",
+            "specializations": [
+                "Engineering",
+                "Science",
+                "Technology",
+                "Architecture"
+            ],
+            "tuition": "CHF 1,460/year (~€1,500)",
+            "website": "https://ethz.ch"
+        },
+        {
+            "name": "University of Amsterdam",
+            "location": "Amsterdam, Netherlands",
+            "ranking": "Top 60 globally",
+            "specializations": [
+                "Business",
+                "Economics",
+                "Social Sciences",
+                "Communication"
+            ],
+            "tuition": "€8,000 - €12,000/year",
+            "website": "https://www.uva.nl"
+        },
+        {
+            "name": "Sorbonne University",
+            "location": "Paris, France",
+            "ranking": "Top 100 globally",
+            "specializations": [
+                "Arts",
+                "Science",
+                "Medicine",
+                "Engineering"
+            ],
+            "tuition": "€170 - €600/year",
+            "website": "https://www.sorbonne-universite.fr"
+        },
+        {
+            "name": "KU Leuven",
+            "location": "Leuven, Belgium",
+            "ranking": "Top 50 in Europe",
+            "specializations": [
+                "Engineering",
+                "Science",
+                "Medicine",
+                "Theology"
+            ],
+            "tuition": "€900 - €7,000/year",
+            "website": "https://www.kuleuven.be"
+        },
+        {
+            "name": "University of Copenhagen",
+            "location": "Copenhagen, Denmark",
+            "ranking": "Top 100 globally",
+            "specializations": [
+                "Natural Sciences",
+                "Health Sciences",
+                "Social Sciences"
+            ],
+            "tuition": "€6,000 - €16,000/year",
+            "website": "https://www.ku.dk"
+        }
+    ],
+    "popularCourses": [
+        {
+            "course": "Engineering (Mechanical, Electrical, Civil)",
+            "icon": "Factory",
+            "image": "https://images.unsplash.com/photo-1537462715879-360eeb61a0ad?w=800&q=80",
+            "description": "World-renowned engineering programs in Germany, Netherlands, and Switzerland focusing on automotive, renewable energy, and advanced manufacturing technologies.",
+            "scope": "Germany's industrial powerhouse offers exceptional opportunities for engineers in automotive (BMW, Volkswagen, Mercedes), manufacturing, and renewable energy sectors. EU Blue Card eligibility and competitive salaries with excellent work-life balance.",
+            "averageSalary": "€40,000 - €75,000/year"
+        },
+        {
+            "course": "Computer Science & IT",
+            "icon": "Terminal",
+            "image": "https://images.unsplash.com/photo-1504639725590-34d0984388bd?w=800&q=80",
+            "description": "Innovative computer science programs covering software engineering, AI, blockchain, and tech entrepreneurship in Europe's thriving tech ecosystem.",
+            "scope": "Booming tech hubs in Berlin, Amsterdam, Barcelona, and Paris with startups and tech giants. High demand for software developers, data engineers, and DevOps specialists. Many English-speaking roles available. Growing opportunities in fintech, healthtech, and AI startups.",
+            "averageSalary": "€45,000 - €85,000/year"
+        },
+        {
+            "course": "Business & Management",
+            "icon": "Building",
+            "image": "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?w=800&q=80",
+            "description": "Premier MBA and business programs at top European business schools like INSEAD, HEC Paris, and ESADE focusing on international business and innovation.",
+            "scope": "Strong placement in management consulting (McKinsey, BCG), finance, and multinational corporations across Europe. EU business schools highly regarded globally. Opportunities in London's financial district, Frankfurt's banking sector, and Amsterdam's trading firms.",
+            "averageSalary": "€40,000 - €80,000/year"
+        },
+        {
+            "course": "Data Science & Analytics",
+            "icon": "LineChart",
+            "image": "https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=800&q=80",
+            "description": "Advanced data science programs combining statistics, machine learning, and business analytics with real-world applications across industries.",
+            "scope": "Rapidly expanding field with high demand across EU's finance, healthcare, automotive, and e-commerce sectors. Data scientists consistently among top-paid professionals. Strong demand for AI specialists, data engineers, and business analysts with opportunities for remote work.",
+            "averageSalary": "€50,000 - €90,000/year"
+        },
+        {
+            "course": "Renewable Energy & Sustainability",
+            "icon": "Leaf",
+            "image": "https://images.unsplash.com/photo-1509391366360-2e959784a276?w=800&q=80",
+            "description": "Specialized programs in renewable energy, environmental engineering, and sustainability focusing on wind, solar, and green technology innovations.",
+            "scope": "Europe leads in green technology with massive investments in renewable energy. Growing demand for sustainability experts in Nordic countries, Germany, and Netherlands. Careers in renewable energy companies, environmental consulting, and EU sustainability initiatives. Excellent job security in expanding sector.",
+            "averageSalary": "€42,000 - €75,000/year"
+        },
+        {
+            "course": "Medicine & Healthcare",
+            "icon": "Activity",
+            "image": "https://images.unsplash.com/photo-1631217868264-e5b90bb7e133?w=800&q=80",
+            "description": "High-quality medical education in countries like Germany, France, and Poland with modern facilities, clinical training, and affordable or free tuition.",
+            "scope": "EU recognition of medical degrees enables practice across member states. Growing demand for healthcare professionals especially in Germany, UK, and Nordic countries. Competitive salaries with excellent social benefits and healthcare systems. Opportunities in research, public health, and specialized medicine.",
+            "averageSalary": "€45,000 - €95,000/year"
+        }
+    ],
+    "topCities": [
+        {
+            "name": "Berlin, Germany",
+            "description": "Vibrant, affordable capital with thriving startup scene, free university education, and rich cultural heritage.",
+            "imageUrl": "https://images.unsplash.com/photo-1560969184-10fe8719e047?w=800&q=80",
+            "studentPopulation": "190,000+",
+            "universities": 40,
+            "averageRent": "€600 - €900/month",
+            "highlights": [
+                "Free education",
+                "Startup hub",
+                "Affordable living",
+                "Multicultural"
+            ]
+        },
+        {
+            "name": "Amsterdam, Netherlands",
+            "description": "International city with nearly all programs in English, excellent bike infrastructure, and high quality of life.",
+            "imageUrl": "https://images.unsplash.com/photo-1534351590666-13e3e96b5017?w=800&q=80",
+            "studentPopulation": "125,000+",
+            "universities": 10,
+            "averageRent": "€700 - €1,200/month",
+            "highlights": [
+                "English everywhere",
+                "Bike-friendly",
+                "International atmosphere",
+                "Innovation hub"
+            ]
+        },
+        {
+            "name": "Paris, France",
+            "description": "The City of Light offers prestigious universities, affordable public education, and unmatched cultural experiences.",
+            "imageUrl": "https://images.unsplash.com/photo-1502602898657-3e91760cbb34?w=800&q=80",
+            "studentPopulation": "300,000+",
+            "universities": 17,
+            "averageRent": "€800 - €1,300/month",
+            "highlights": [
+                "Cultural capital",
+                "Very low tuition",
+                "World-class universities",
+                "Art & history"
+            ]
+        },
+        {
+            "name": "Munich, Germany",
+            "description": "High quality of life, strong economy, home to TUM and LMU, and gateway to the Alps.",
+            "imageUrl": "https://images.unsplash.com/photo-1595867818082-083862f3d630?w=800&q=80",
+            "studentPopulation": "120,000+",
+            "universities": 12,
+            "averageRent": "€700 - €1,100/month",
+            "highlights": [
+                "Top universities",
+                "Strong economy",
+                "Beautiful city",
+                "Tech companies"
+            ]
+        },
+        {
+            "name": "Copenhagen, Denmark",
+            "description": "Design-focused city with high living standards, bike culture, and innovative educational approach.",
+            "imageUrl": "https://images.unsplash.com/photo-1513622470522-26c3c8a854bc?w=800&q=80",
+            "studentPopulation": "75,000+",
+            "universities": 8,
+            "averageRent": "€800 - €1,400/month",
+            "highlights": [
+                "Innovation hub",
+                "Sustainability leader",
+                "High quality of life",
+                "Design & architecture"
+            ]
+        },
+        {
+            "name": "Barcelona, Spain",
+            "description": "Mediterranean lifestyle, growing tech scene, affordable costs, and year-round pleasant weather.",
+            "imageUrl": "https://images.unsplash.com/photo-1562883676-8c7feb83f09b?w=800&q=80",
+            "studentPopulation": "150,000+",
+            "universities": 12,
+            "averageRent": "€500 - €900/month",
+            "highlights": [
+                "Beach city",
+                "Affordable",
+                "Tech scene",
+                "Great weather"
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "question": "Which European countries offer free education?",
+            "answer": "Germany, Norway, Finland, and Iceland offer free education at public universities for all students including internationals. France offers very low fees (€170-600/year). Austria, Czech Republic, and Greece also have free or very low-cost options with some conditions."
+        },
+        {
+            "question": "Do I need to learn the local language to study in Europe?",
+            "answer": "Many Master's programs are taught entirely in English, especially in Netherlands, Germany, Sweden, and Denmark. For Bachelor's programs, some countries require local language proficiency. However, learning the local language helps with daily life, cultural integration, and job opportunities."
+        },
+        {
+            "question": "Can I work while studying in the EU?",
+            "answer": "Yes, but it varies by country. Germany allows 120 full days or 240 half days per year. France allows 20 hours/week. Netherlands allows 16 hours/week during semester. Most countries allow unlimited hours during official breaks. EU students have unrestricted work rights."
+        },
+        {
+            "question": "What is the Schengen visa and how does it benefit students?",
+            "answer": "A Schengen visa/residence permit allows free travel across 27 European countries without additional visas. As a student, you can explore different European countries during breaks and weekends, making your study experience truly international."
+        },
+        {
+            "question": "Can I stay in Europe after graduation?",
+            "answer": "Most European countries offer post-study work permits: Germany (18 months job-seeking visa), France (12 months), Netherlands (1 year search year), Spain (12 months). These allow you to find employment and transition to work permits. Requirements for permanent residency vary by country (typically 5 years of residence)."
+        },
+        {
+            "question": "How much money do I need to show for a student visa?",
+            "answer": "Requirements vary by country: Germany requires proof of €11,208/year (currently via blocked account), France needs €615/month, Netherlands requires €1,145/month. Check specific requirements for your destination country. This amount should cover living expenses, not tuition."
+        },
+        {
+            "question": "Are there scholarships for non-EU international students?",
+            "answer": "Yes! Major scholarships include: Erasmus+ (EU-funded), DAAD (Germany), Eiffel Scholarship (France), Orange Knowledge Programme (Netherlands), Swedish Institute Scholarships, and numerous university-specific scholarships. Many cover full tuition and living costs."
+        },
+        {
+            "question": "What are the language requirements for English-taught programs?",
+            "answer": "Most universities require IELTS 6.0-6.5 or TOEFL iBT 80-90 for Bachelor's, and IELTS 6.5-7.0 or TOEFL iBT 90-100 for Master's programs. Some universities also accept Cambridge English, PTE, or Duolingo English Test. Requirements vary by institution and program."
+        },
+        {
+            "question": "How is the healthcare system for international students?",
+            "answer": "EU students can use their European Health Insurance Card (EHIC). Non-EU students typically need to enroll in public health insurance (around €80-110/month in Germany) or purchase private insurance. Most countries require health insurance as a condition of residence permit. Quality of healthcare is generally excellent across Europe."
+        }
+    ],
+    "quickFacts": {
+        "visaSuccess": "94%",
+        "workRights": "Varies by country (16-20 hours/week typically)",
+        "postStudyVisa": "12-18 months job-seeking visa",
+        "intakes": [
+            "September/October",
+            "February/March (limited)"
+        ],
+        "universities": 1000,
+        "languageRequirement": "IELTS 6.0-7.0 or German/French proficiency"
+    }
+}

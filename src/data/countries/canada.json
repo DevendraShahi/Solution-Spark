@@ -1,0 +1,382 @@
+{
+    "id": "canada",
+    "name": "Canada",
+    "flag": "🇨🇦",
+    "image": "https://images.unsplash.com/photo-1517935706615-2717063c2225?q=80&w=1965&auto=format&fit=crop",
+    "description": "Canada is renowned for its welcoming immigration policies, world-class education system, and high quality of life. As one of the most multicultural countries globally, Canada offers international students exceptional academic programs, affordable education compared to the US and UK, and clear pathways to permanent residency.",
+    "whyStudyHere": {
+        "title": "Why Study in Canada?",
+        "reasons": [
+            {
+                "title": "Globally Recognized Education",
+                "description": "Canadian degrees are recognized worldwide with universities consistently ranking among the top 100 globally."
+            },
+            {
+                "title": "Affordable Quality Education",
+                "description": "Lower tuition fees than US/UK while maintaining excellent academic standards and research opportunities."
+            },
+            {
+                "title": "Clear PR Pathway",
+                "description": "One of the easiest immigration systems for international students with programs like CEC and PNP."
+            },
+            {
+                "title": "Work Opportunities",
+                "description": "Work up to 24 hours/week during studies, unlimited during breaks, plus Post-Graduation Work Permit (PGWP) for up to 3 years."
+            },
+            {
+                "title": "Safe & Multicultural",
+                "description": "Consistently ranked as one of the safest countries with a welcoming attitude toward international students."
+            },
+            {
+                "title": "Co-op Programs",
+                "description": "Many programs offer paid co-op internships, providing valuable work experience and helping offset costs."
+            }
+        ]
+    },
+    "costOfLiving": {
+        "title": "Cost of Living in Canada",
+        "description": "Living costs vary significantly across Canadian cities. Toronto and Vancouver are most expensive, while cities like Montreal, Calgary, and Winnipeg offer more affordable options.",
+        "currency": "CAD",
+        "monthlyExpenses": [
+            {
+                "category": "Accommodation",
+                "amount": "C$600 - C$1,500",
+                "description": "Shared apartment, homestay, or student residence"
+            },
+            {
+                "category": "Food & Groceries",
+                "amount": "C$300 - C$500",
+                "description": "Groceries and occasional dining out"
+            },
+            {
+                "category": "Transportation",
+                "amount": "C$100 - C$150",
+                "description": "Public transit with student discount"
+            },
+            {
+                "category": "Utilities",
+                "amount": "C$100 - C$200",
+                "description": "Heat, electricity, water (often included in rent)"
+            },
+            {
+                "category": "Mobile & Internet",
+                "amount": "C$60 - C$100",
+                "description": "Phone and internet plan"
+            },
+            {
+                "category": "Miscellaneous",
+                "amount": "C$250 - C$400",
+                "description": "Entertainment, clothing, personal items"
+            }
+        ],
+        "totalMonthly": "C$1,410 - C$2,850",
+        "totalYearly": "C$16,920 - C$34,200"
+    },
+    "costOfStudying": {
+        "title": "Cost of Studying in Canada",
+        "description": "Canada offers excellent value for money with quality education at lower costs than many Western countries. Tuition varies by province, institution, and program.",
+        "levels": [
+            {
+                "level": "ESL/Language Programs",
+                "tuition": "C$1,000 - C$2,500/session",
+                "duration": "Variable (4-48 weeks)"
+            },
+            {
+                "level": "Diploma/Certificate",
+                "tuition": "C$10,000 - C$18,000/year",
+                "duration": "1-2 years"
+            },
+            {
+                "level": "Undergraduate (Bachelor's)",
+                "tuition": "C$15,000 - C$35,000/year",
+                "duration": "3-4 years"
+            },
+            {
+                "level": "Postgraduate (Master's)",
+                "tuition": "C$18,000 - C$40,000/year",
+                "duration": "1-2 years"
+            },
+            {
+                "level": "Doctoral (PhD)",
+                "tuition": "C$7,000 - C$25,000/year",
+                "duration": "4-6 years"
+            }
+        ],
+        "additionalCosts": [
+            {
+                "item": "Study Permit Application",
+                "cost": "C$150"
+            },
+            {
+                "item": "Biometrics",
+                "cost": "C$85"
+            },
+            {
+                "item": "Health Insurance",
+                "cost": "C$600 - C$900/year"
+            },
+            {
+                "item": "Books & Supplies",
+                "cost": "C$1,000 - C$1,500/year"
+            }
+        ],
+        "scholarships": [
+            "Vanier Canada Graduate Scholarships (C$50,000/year)",
+            "Ontario Graduate Scholarship",
+            "University-specific entrance scholarships",
+            "International student scholarships (various amounts)"
+        ]
+    },
+    "popularUniversities": [
+        {
+            "name": "University of Toronto",
+            "location": "Toronto, Ontario",
+            "ranking": "#1 in Canada, Top 25 globally",
+            "specializations": [
+                "Medicine",
+                "Engineering",
+                "Computer Science",
+                "Business"
+            ],
+            "tuition": "C$45,000 - C$58,000/year",
+            "website": "https://www.utoronto.ca"
+        },
+        {
+            "name": "University of British Columbia (UBC)",
+            "location": "Vancouver, BC",
+            "ranking": "#2 in Canada, Top 40 globally",
+            "specializations": [
+                "Forestry",
+                "Geography",
+                "Sports Science",
+                "Mining Engineering"
+            ],
+            "tuition": "C$35,000 - C$52,000/year",
+            "website": "https://www.ubc.ca"
+        },
+        {
+            "name": "McGill University",
+            "location": "Montreal, Quebec",
+            "ranking": "#3 in Canada, Top 50 globally",
+            "specializations": [
+                "Medicine",
+                "Law",
+                "Science",
+                "Arts"
+            ],
+            "tuition": "C$20,000 - C$50,000/year",
+            "website": "https://www.mcgill.ca"
+        },
+        {
+            "name": "University of Alberta",
+            "location": "Edmonton, Alberta",
+            "ranking": "Top 5 in Canada",
+            "specializations": [
+                "Petroleum Engineering",
+                "Agriculture",
+                "Pharmacy",
+                "Nursing"
+            ],
+            "tuition": "C$25,000 - C$35,000/year",
+            "website": "https://www.ualberta.ca"
+        },
+        {
+            "name": "University of Waterloo",
+            "location": "Waterloo, Ontario",
+            "ranking": "#1 for Engineering in Canada",
+            "specializations": [
+                "Engineering",
+                "Computer Science",
+                "Mathematics",
+                "Co-op Programs"
+            ],
+            "tuition": "C$35,000 - C$48,000/year",
+            "website": "https://uwaterloo.ca"
+        },
+        {
+            "name": "Western University",
+            "location": "London, Ontario",
+            "ranking": "Top 10 in Canada",
+            "specializations": [
+                "Business (Ivey)",
+                "Medicine",
+                "Engineering",
+                "Arts"
+            ],
+            "tuition": "C$30,000 - C$45,000/year",
+            "website": "https://www.uwo.ca"
+        }
+    ],
+    "popularCourses": [
+        {
+            "course": "Computer Science & IT",
+            "icon": "Laptop",
+            "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?w=800&q=80",
+            "description": "Advanced programs in software development, artificial intelligence, machine learning, cloud computing, and cybersecurity with co-op opportunities.",
+            "scope": "Thriving tech hubs in Toronto, Vancouver, and Montreal with strong demand for software engineers, AI specialists, and cloud architects. Canada's growing tech sector offers competitive salaries and clear pathways to permanent residency through tech talent streams.",
+            "averageSalary": "C$60,000 - C$120,000/year"
+        },
+        {
+            "course": "Business Administration (MBA)",
+            "icon": "Award",
+            "image": "https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=800&q=80",
+            "description": "Top-ranked MBA programs focusing on leadership, strategic thinking, global business, innovation, and entrepreneurship with extensive networking opportunities.",
+            "scope": "Strong placement in consulting firms, banks, tech companies, and multinational corporations. Canadian MBA graduates highly valued globally. Opportunities in management consulting, investment banking, product management, and business strategy roles.",
+            "averageSalary": "C$65,000 - C$130,000/year"
+        },
+        {
+            "course": "Engineering (All fields)",
+            "icon": "Wrench",
+            "image": "https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?w=800&q=80",
+            "description": "CEAB-accredited engineering programs in software, civil, mechanical, electrical, and petroleum engineering with mandatory co-op work terms.",
+            "scope": "Engineers in high demand across infrastructure, energy, technology, and manufacturing sectors. Professional Engineer (P.Eng) designation recognized globally. Strong job security and excellent salaries, especially in Alberta's energy sector and Ontario's manufacturing hub.",
+            "averageSalary": "C$60,000 - C$110,000/year"
+        },
+        {
+            "course": "Healthcare & Nursing",
+            "icon": "HeartPulse",
+            "image": "https://images.unsplash.com/photo-1584515933487-9bfa00d19ca8?w=800&q=80",
+            "description": "Comprehensive nursing and healthcare programs with clinical training in Canadian hospitals, preparing for registration with provincial nursing colleges.",
+            "scope": "Severe shortage of nurses across Canada ensures exceptional job security and fast-track PR eligibility. Healthcare workers prioritized in Express Entry and PNP programs. Competitive salaries with excellent benefits and work-life balance in public healthcare system.",
+            "averageSalary": "C$55,000 - C$95,000/year"
+        },
+        {
+            "course": "Data Science & Analytics",
+            "icon": "BarChart3",
+            "image": "https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=800&q=80",
+            "description": "Cutting-edge programs in big data, predictive analytics, machine learning, AI, and statistical modeling using Python, R, and modern data tools.",
+            "scope": "Explosive growth in data science roles across finance, healthcare, e-commerce, and government sectors. Data scientists among highest-paid tech professionals. Strong demand for business intelligence analysts, machine learning engineers, and data architects with remote work opportunities.",
+            "averageSalary": "C$70,000 - C$130,000/year"
+        },
+        {
+            "course": "Accounting & Finance",
+            "icon": "DollarSign",
+            "image": "https://images.unsplash.com/photo-1611095790444-1dfa35e37b52?w=800&q=80",
+            "description": "CPA-aligned accounting programs and finance degrees covering financial analysis, taxation, auditing, corporate finance, and investment management.",
+            "scope": "Consistent demand for CPAs and financial professionals across all industries. Big 4 firms, banks, investment companies, and corporations actively recruit. CPA designation provides excellent earning potential and career advancement. Strong pathway to PR through skilled migration.",
+            "averageSalary": "C$50,000 - C$100,000/year"
+        }
+    ],
+    "topCities": [
+        {
+            "name": "Toronto",
+            "description": "Canada's largest city and financial hub offers diverse employment opportunities, top universities, and a vibrant international community.",
+            "imageUrl": "https://images.unsplash.com/photo-1517935706615-2717063c2225?w=800&q=80",
+            "studentPopulation": "200,000+",
+            "universities": 15,
+            "averageRent": "C$1,200 - C$2,000/month",
+            "highlights": [
+                "Job opportunities",
+                "Multicultural",
+                "Top universities",
+                "Business hub"
+            ]
+        },
+        {
+            "name": "Vancouver",
+            "description": "Beautiful coastal city with mild climate, stunning nature, and strong tech industry. One of the most liveable cities globally.",
+            "imageUrl": "https://images.unsplash.com/photo-1559511260-66a654ae982a?w=800&q=80",
+            "studentPopulation": "150,000+",
+            "universities": 12,
+            "averageRent": "C$1,000 - C$1,800/month",
+            "highlights": [
+                "Beautiful nature",
+                "Mild climate",
+                "Tech industry",
+                "Outdoor lifestyle"
+            ]
+        },
+        {
+            "name": "Montreal",
+            "description": "Bilingual city (French/English) with European charm, lowest living costs among major cities, and vibrant cultural scene.",
+            "imageUrl": "https://images.unsplash.com/photo-1562399771-c3c5339c5a1f?w=800&q=80",
+            "studentPopulation": "180,000+",
+            "universities": 11,
+            "averageRent": "C$700 - C$1,200/month",
+            "highlights": [
+                "Most affordable",
+                "European culture",
+                "Bilingual advantage",
+                "Arts & festivals"
+            ]
+        },
+        {
+            "name": "Calgary",
+            "description": "Energy industry hub with strong economy, proximity to Rocky Mountains, and growing tech sector.",
+            "imageUrl": "https://images.unsplash.com/photo-1519659528534-7fd733a832a0?w=800&q=80",
+            "studentPopulation": "80,000+",
+            "universities": 4,
+            "averageRent": "C$800 - C$1,400/month",
+            "highlights": [
+                "High salaries",
+                "No provincial tax",
+                "Mountain access",
+                "Energy sector jobs"
+            ]
+        },
+        {
+            "name": "Ottawa",
+            "description": "Canada's capital city offers government job opportunities, bilingual environment, and high quality of life.",
+            "imageUrl": "https://images.unsplash.com/photo-1605916217751-6af46b3b9afb?w=800&q=80",
+            "studentPopulation": "60,000+",
+            "universities": 4,
+            "averageRent": "C$900 - C$1,500/month",
+            "highlights": [
+                "Government jobs",
+                "Bilingual",
+                "Safe city",
+                "Tech opportunities"
+            ]
+        }
+    ],
+    "faqs": [
+        {
+            "question": "What is the Post-Graduation Work Permit (PGWP)?",
+            "answer": "PGWP allows international graduates to work in Canada for up to 3 years after completing their studies. The permit length equals your study duration (minimum 8 months study required). You must apply within 180 days of getting your final grades, and it's a crucial step toward permanent residency."
+        },
+        {
+            "question": "How can I get Permanent Residency (PR) after studying in Canada?",
+            "answer": "Canada offers multiple PR pathways: Canadian Experience Class (CEC) after 1 year of skilled work experience, Provincial Nominee Programs (PNP), and Express Entry. Having Canadian education gives you extra points. Many students achieve PR within 1-3 years after graduation."
+        },
+        {
+            "question": "How many hours can international students work in Canada?",
+            "answer": "From November 2022 to April 2024, students can work up to 24 hours per week off-campus during semesters and unlimited hours during scheduled breaks (summer, winter). You don't need a separate work permit - it's included in your study permit."
+        },
+        {
+            "question": "What is a SIN number and do I need one?",
+            "answer": "A Social Insurance Number (SIN) is required to work in Canada and access government benefits. As an international student eligible to work, you can apply for a SIN for free from Service Canada. You'll need your study permit showing you're allowed to work off-campus."
+        },
+        {
+            "question": "Do I need health insurance in Canada?",
+            "answer": "Yes. Some provinces (like Alberta, BC, Saskatchewan) provide provincial health coverage to international students. Others require private health insurance. Many universities include health insurance in their fees. Annual costs range from C$600-900 if not covered provincially."
+        },
+        {
+            "question": "What is a Co-op program and how does it work?",
+            "answer": "Co-op (cooperative education) programs alternate study terms with paid work terms in your field. They typically extend your degree by 1-2 semesters but provide 12-16 months of paid work experience. Popular in engineering, IT, and business programs. No separate Co-op work permit needed."
+        },
+        {
+            "question": "Can my spouse/partner work while I study in Canada?",
+            "answer": "Yes! If you're in a full-time program at a designated learning institution, your spouse/common-law partner can apply for an open work permit without restrictions on hours or employer. This significantly helps with living expenses."
+        },
+        {
+            "question": "What are DLI and why is it important?",
+            "answer": "Designated Learning Institutions (DLI) are schools approved by the Canadian government to host international students. Only students at DLIs are eligible for study permits and PGWP. Always verify your institution has a DLI number before applying."
+        },
+        {
+            "question": "How much proof of funds do I need for a study permit?",
+            "answer": "You need to show: first year's tuition + C$10,000 (for anywhere except Quebec; C$11,000 for Quebec) for living expenses. For example, if tuition is C$25,000, you need proof of approximately C$35,000. Add C$4,000 for each accompanying family member."
+        }
+    ],
+    "quickFacts": {
+        "visaSuccess": "92%",
+        "workRights": "24 hours/week during semester",
+        "postStudyVisa": "Up to 3 years PGWP",
+        "intakes": [
+            "September",
+            "January",
+            "May"
+        ],
+        "universities": 90,
+        "languageRequirement": "IELTS 6.0-7.0 / PTE 58-65"
+    }
+}
