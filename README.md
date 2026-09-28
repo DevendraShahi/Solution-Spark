@@ -1,36 +1,106 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Solution Spark Education Consultancy
 
-## Getting Started
+A professional, modern website for Solution Spark Education Consultancy - helping Nepali students study abroad in Japan, Australia, Canada, and Europe.
 
-First, run the development server:
+## 🚀 Tech Stack
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+- **Framework**: Next.js 15 (App Router)
+- **Language**: TypeScript
+- **Styling**: Tailwind CSS v4
+- **UI Components**: Custom components with class-variance-authority
+- **Animations**: Framer Motion
+- **Icons**: Lucide React
+- **Theme**: next-themes (Dark/Light mode)
+- **Forms**: React Hook Form + Zod
+
+## 📁 Project Structure
+
+```
+solution-spark-edu/
+├── app/
+│   ├── globals.css          # Global styles & Tailwind config
+│   ├── layout.tsx           # Root layout with Header/Footer
+│   ├── page.tsx             # Home page
+│   ├── about/               # About page
+│   ├── contact/             # Contact page with form
+│   ├── services/            # Services page
+│   ├── success-stories/     # Success stories/testimonials
+│   └── destinations/
+│       ├── page.tsx         # All destinations
+│       └── [slug]/          # Dynamic destination pages
+├── components/
+│   ├── layout/
+│   │   ├── Header.tsx       # Navigation header
+│   │   └── Footer.tsx       # Site footer
+│   ├── ui/                  # Reusable UI components
+│   │   ├── button.tsx
+│   │   ├── card.tsx
+│   │   ├── input.tsx
+│   │   ├── textarea.tsx
+│   │   ├── select.tsx
+│   │   └── badge.tsx
+│   └── providers.tsx        # Theme provider
+├── lib/
+│   ├── utils.ts             # Utility functions
+│   ├── constants.ts         # Site config, services, FAQs
+│   └── destinations.ts      # Destination data
+└── public/                  # Static assets
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## 🛠️ Getting Started
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. **Install dependencies**:
+   ```bash
+   npm install
+   ```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+2. **Run development server**:
+   ```bash
+   npm run dev
+   ```
 
-## Learn More
+3. **Open browser**:
+   Navigate to [http://localhost:3000](http://localhost:3000)
 
-To learn more about Next.js, take a look at the following resources:
+## 📦 Build for Production
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+```bash
+npm run build
+npm start
+```
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 🌐 Deployment
 
-## Deploy on Vercel
+### Vercel (Recommended)
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+1. Push code to GitHub
+2. Connect repository to Vercel
+3. Deploy automatically
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+### Manual Deployment
+
+```bash
+npm run build
+# Deploy .next folder to your hosting provider
+```
+
+## ✨ Features
+
+- **Responsive Design**: Mobile-first, works on all devices
+- **Dark/Light Mode**: Toggle between themes
+- **SEO Optimized**: Meta tags, structured data
+- **Performance**: Optimized images, lazy loading
+- **Animations**: Smooth transitions with Framer Motion
+- **Contact Form**: Quick assessment form
+- **Dynamic Pages**: Country-specific destination pages
+
+## 📞 Contact Information
+
+- **Email**: sltnspark@gmail.com
+- **Phone**: 01-4220880, 9851248324, 9860452376
+- **Address**: Bagbazar-28, Siddhartha Marg, Kathmandu, Nepal
+- **Facebook**: [Solution Spark Education Consultancy](https://www.facebook.com/sltnspark)
+
+## 📄 License
+
+© 2024 Solution Spark Education Consultancy. All rights reserved.
